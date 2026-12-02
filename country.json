@@ -1,0 +1,566 @@
+{
+  "name": "Kenya",
+  "slug": "kenya",
+  "iso2": "KE",
+  "accent": "#006600",
+  "capital": "Nairobi",
+  "officialName": "Republic of Kenya",
+  "tagline": "Nairobi cabinet desks for SHA, Huduma, and the National Treasury",
+  "population": "≈56 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Swahili"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Social Health Authority steps written for the Ministry of Health, not the retired NHIF script",
+    "Huduma and civil-registration questions pointed at Interior",
+    "County, sub-county, and ward routing for Nairobi, Mombasa, and Kisumu"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "national-treasury",
+    "interior",
+    "labour-social-protection",
+    "agriculture"
+  ],
+  "nationalFocus": "Routing SHA health cover, national identity, and KRA files to the Kenyan ministry or authority that holds them.",
+  "geo": {
+    "levels": [
+      "County",
+      "Sub-county",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "Nairobi",
+        "districts": [
+          {
+            "name": "Westlands",
+            "areas": [
+              "Parklands",
+              "Kangemi",
+              "Kilimani"
+            ]
+          },
+          {
+            "name": "Embakasi East",
+            "areas": [
+              "Utawala",
+              "Mihango",
+              "Embakasi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mombasa",
+        "districts": [
+          {
+            "name": "Mvita",
+            "areas": [
+              "Old Town",
+              "Majengo",
+              "Tononoka"
+            ]
+          },
+          {
+            "name": "Nyali",
+            "areas": [
+              "Nyali",
+              "Kongowea",
+              "Frere Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kisumu",
+        "districts": [
+          {
+            "name": "Kisumu Central",
+            "areas": [
+              "Milimani",
+              "Kondele",
+              "Nyalenda"
+            ]
+          },
+          {
+            "name": "Kisumu East",
+            "areas": [
+              "Kajulu",
+              "Kolwa",
+              "Manyatta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nakuru",
+        "districts": [
+          {
+            "name": "Nakuru Town East",
+            "areas": [
+              "Section 58",
+              "Lanet",
+              "Kiamunyi"
+            ]
+          },
+          {
+            "name": "Naivasha",
+            "areas": [
+              "Naivasha Town",
+              "Mai Mahiu",
+              "Viwandani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uasin Gishu",
+        "districts": [
+          {
+            "name": "Ainabkoi",
+            "areas": [
+              "Kapsoya",
+              "Cheptiret",
+              "Simat"
+            ]
+          },
+          {
+            "name": "Turbo",
+            "areas": [
+              "Turbo",
+              "Kiplombe",
+              "Tapsagoi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kiambu",
+        "districts": [
+          {
+            "name": "Thika Town",
+            "areas": [
+              "Thika",
+              "Makongeni",
+              "Hospital"
+            ]
+          },
+          {
+            "name": "Kiambaa",
+            "areas": [
+              "Kiambu Town",
+              "Muchatha",
+              "Cianda"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The elected president heads the Cabinet with the deputy president, the attorney-general, and cabinet secretaries approved by Parliament.",
+  "executive": "President William Ruto heads the Cabinet. Deputy President Kithure Kindiki took office after the 2024 impeachment of his predecessor. Aden Duale is Cabinet Secretary for Health and Julius Migos Ogamba is Cabinet Secretary for Education in the cabinet list current on the presidency site references. Verified 2 December 2026.",
+  "repoDescription": "Kenya citizen desk for President Ruto's Cabinet, the Ministry of Health and the Social Health Authority, and the Kenya Revenue Authority.",
+  "sources": [
+    "https://www.president.go.ke/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Kenya"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals and the Social Health Authority, the public insurer that replaced NHIF.",
+      "services": [
+        {
+          "name": "SHA registration",
+          "description": "Residents register with the Social Health Authority for public health cover Residents of Kenya file this with Ministry of Health."
+        },
+        {
+          "name": "Facility selection",
+          "description": "A member selects the public facility tied to the SHA record Residents of Kenya file this with Ministry of Health."
+        },
+        {
+          "name": "Linda Mama follow-up",
+          "description": "A mother asks how maternity cover is recorded under the current health scheme Residents of Kenya file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts SHA registration when the applicant lives outside the main city",
+        "A Facility selection file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Linda Mama follow-up after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the SHA registration packet, matching the civil identity record.",
+        "Scan Facility selection supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "SHA registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents register with the Social Health Authority for public health cover Residents of Kenya file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the SHA registration form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge SHA registration at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs basic education, the Kenya National Examinations Council, and teacher deployment.",
+      "services": [
+        {
+          "name": "School place in a public school",
+          "description": "Parents seek a place in a public primary or secondary school Residents of Kenya file this with Ministry of Education."
+        },
+        {
+          "name": "KCSE result slip",
+          "description": "A candidate requests a Kenya Certificate of Secondary Education slip Residents of Kenya file this with Ministry of Education."
+        },
+        {
+          "name": "HELB loan pointer",
+          "description": "A university student is pointed to the Higher Education Loans Board file Residents of Kenya file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts School place in a public school when the applicant lives outside the main city",
+        "A KCSE result slip file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on HELB loan pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place in a public school packet, matching the civil identity record.",
+        "Scan KCSE result slip supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place in a public school",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public primary or secondary school Residents of Kenya file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place in a public school form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place in a public school at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "national-treasury",
+      "name": "The National Treasury and Economic Planning",
+      "icon": "Banknote",
+      "description": "The National Treasury oversees the Kenya Revenue Authority, which issues the KRA PIN and collects income tax and VAT.",
+      "services": [
+        {
+          "name": "KRA PIN registration",
+          "description": "A person or business registers a PIN with the Kenya Revenue Authority Residents of Kenya file this with The National Treasury and Economic Planning."
+        },
+        {
+          "name": "iTax income return",
+          "description": "A taxpayer files the annual income return on iTax Residents of Kenya file this with The National Treasury and Economic Planning."
+        },
+        {
+          "name": "VAT obligation",
+          "description": "A business checks whether it must register for VAT Residents of Kenya file this with The National Treasury and Economic Planning."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts KRA PIN registration when the applicant lives outside the main city",
+        "A iTax income return file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on VAT obligation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the KRA PIN registration packet, matching the civil identity record.",
+        "Scan iTax income return supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "KRA PIN registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business registers a PIN with the Kenya Revenue Authority Residents of Kenya file this with The National Treasury and Economic Planning."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the KRA PIN registration form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge KRA PIN registration at The National Treasury and Economic Planning and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior and National Administration",
+      "icon": "Shield",
+      "description": "Interior and National Administration runs national identity, civil registration, and the national government administration officers.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for or replace the national identity card Residents of Kenya file this with Ministry of Interior and National Administration."
+        },
+        {
+          "name": "Birth certificate",
+          "description": "Parents register a birth and collect the birth certificate Residents of Kenya file this with Ministry of Interior and National Administration."
+        },
+        {
+          "name": "Huduma service referral",
+          "description": "A resident asks which Huduma centre handles a civil document Residents of Kenya file this with Ministry of Interior and National Administration."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts National identity card when the applicant lives outside the main city",
+        "A Birth certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Huduma service referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National identity card packet, matching the civil identity record.",
+        "Scan Birth certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for or replace the national identity card Residents of Kenya file this with Ministry of Interior and National Administration."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National identity card form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National identity card at Ministry of Interior and National Administration and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-protection",
+      "name": "Ministry of Labour and Social Protection",
+      "icon": "HandHeart",
+      "description": "Labour and Social Protection runs the Inua Jamii cash programs and labour inspections.",
+      "services": [
+        {
+          "name": "Inua Jamii enrollment",
+          "description": "An older person or eligible caregiver enrolls in Inua Jamii Residents of Kenya file this with Ministry of Labour and Social Protection."
+        },
+        {
+          "name": "NSSF statement",
+          "description": "A worker requests the National Social Security Fund statement Residents of Kenya file this with Ministry of Labour and Social Protection."
+        },
+        {
+          "name": "Work-injury notice",
+          "description": "A worker files a work-injury notice with the labour office Residents of Kenya file this with Ministry of Labour and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts Inua Jamii enrollment when the applicant lives outside the main city",
+        "A NSSF statement file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Work-injury notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Inua Jamii enrollment packet, matching the civil identity record.",
+        "Scan NSSF statement supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Inua Jamii enrollment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An older person or eligible caregiver enrolls in Inua Jamii Residents of Kenya file this with Ministry of Labour and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Inua Jamii enrollment form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Inua Jamii enrollment at Ministry of Labour and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Livestock Development",
+      "icon": "Wheat",
+      "description": "Agriculture and Livestock Development registers farmers and runs fertilizer and veterinary programs.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer updates the registration used for input support Residents of Kenya file this with Ministry of Agriculture and Livestock Development."
+        },
+        {
+          "name": "Fertilizer e-voucher",
+          "description": "A registered farmer follows the fertilizer e-voucher Residents of Kenya file this with Ministry of Agriculture and Livestock Development."
+        },
+        {
+          "name": "Livestock movement permit",
+          "description": "A herder obtains a movement permit before moving animals Residents of Kenya file this with Ministry of Agriculture and Livestock Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Fertilizer e-voucher file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock movement permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Fertilizer e-voucher supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the registration used for input support Residents of Kenya file this with Ministry of Agriculture and Livestock Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry of Agriculture and Livestock Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lands-housing",
+      "name": "Ministry of Lands, Public Works, Housing and Urban Development",
+      "icon": "Home",
+      "description": "This ministry runs land registration through Ardhi and public housing programs Residents of Kenya use Ministry of Lands, Public Works, Housing and Urban Development for this work.",
+      "services": [
+        {
+          "name": "Ardhi title search",
+          "description": "An owner searches a title on the Ardhi land system Residents of Kenya file this with Ministry of Lands, Public Works, Housing and Urban Development."
+        },
+        {
+          "name": "Stamp duty assessment",
+          "description": "A buyer asks for the stamp-duty assessment on a transfer Residents of Kenya file this with Ministry of Lands, Public Works, Housing and Urban Development."
+        },
+        {
+          "name": "Affordable housing application",
+          "description": "A household applies to an affordable-housing project Residents of Kenya file this with Ministry of Lands, Public Works, Housing and Urban Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts Ardhi title search when the applicant lives outside the main city",
+        "A Stamp duty assessment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Affordable housing application after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Ardhi title search packet, matching the civil identity record.",
+        "Scan Stamp duty assessment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ardhi title search",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner searches a title on the Ardhi land system Residents of Kenya file this with Ministry of Lands, Public Works, Housing and Urban Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Ardhi title search form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Ardhi title search at Ministry of Lands, Public Works, Housing and Urban Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roads-transport",
+      "name": "Ministry of Roads and Transport",
+      "icon": "Bus",
+      "description": "Roads and Transport supervises NTSA licensing and the roads authorities Residents of Kenya use Ministry of Roads and Transport for this work.",
+      "services": [
+        {
+          "name": "NTSA driving licence",
+          "description": "Drivers renew a licence through the National Transport and Safety Authority Residents of Kenya file this with Ministry of Roads and Transport."
+        },
+        {
+          "name": "Vehicle inspection",
+          "description": "Owners book an inspection before a transfer Residents of Kenya file this with Ministry of Roads and Transport."
+        },
+        {
+          "name": "Road works complaint",
+          "description": "A resident reports a failed road section to the roads authority Residents of Kenya file this with Ministry of Roads and Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Kenya, which counter accepts NTSA driving licence when the applicant lives outside the main city",
+        "A Vehicle inspection file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road works complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NTSA driving licence packet, matching the civil identity record.",
+        "Scan Vehicle inspection supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NTSA driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a licence through the National Transport and Safety Authority Residents of Kenya file this with Ministry of Roads and Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NTSA driving licence form must match the identity document Kenya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NTSA driving licence at Ministry of Roads and Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
